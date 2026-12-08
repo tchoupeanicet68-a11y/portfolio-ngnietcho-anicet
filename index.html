@@ -3,329 +3,88 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio de NGNIETCHO TCHOUPE ANICET, développeur full stack, desktop, mobile et créateur multimédia à Bafoussam, Cameroun.">
+  <meta name="description" content="NGNIETCHO TCHOUPE ANICET, développeur full stack à Bafoussam. Découvrez YAMO BUSINESS, LOCAL X et mes réalisations NOUSSISKY : applications web, interfaces et intégration de paiement.">
   <meta name="author" content="NGNIETCHO TCHOUPE ANICET">
-  <meta name="theme-color" content="#101412">
-  <meta property="og:title" content="NGNIETCHO TCHOUPE ANICET — Développeur full stack">
-  <meta property="og:description" content="Applications web, desktop, mobile, conception UML/MERISE, graphisme et montage vidéo.">
+  <meta name="theme-color" content="#142c43">
+  <meta property="og:title" content="Anicet Tchoupe — Développeur full stack">
+  <meta property="og:description" content="Des interfaces soignées. Des applications concrètes. Découvrez mes projets et mon parcours en génie logiciel.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/photo-ngnietcho-anicet.jpg">
-  <title>NGNIETCHO TCHOUPE ANICET — Portfolio</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css">
-  <script src="assets/script.js" defer></script>
+  <meta property="og:image" content="https://tchoupeanicet68-a11y.github.io/portfolio-ngnietcho-anicet/assets/photo-ngnietcho-anicet.jpg">
+  <meta property="og:url" content="https://tchoupeanicet68-a11y.github.io/portfolio-ngnietcho-anicet/">
+  <title>Anicet Tchoupe — Développeur full stack</title>
+  <link rel="icon" href="assets/favicon.svg?v=20261208" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261208">
+  <script src="assets/script.js?v=20261208" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
-
-  <header class="site-header" id="accueil">
-    <nav class="nav container" aria-label="Navigation principale">
-      <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
-        <span class="brand-mark">NTA</span>
-        <span>NGNIETCHO <b>ANICET</b></span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu">
-        <span></span><span></span><span></span>
-      </button>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Navigation principale">
+      <a class="brand" href="#accueil" aria-label="Anicet Tchoupe, accueil"><span class="brand-mark" aria-hidden="true">at.</span><span>Anicet <strong>Tchoupe</strong></span></a>
+      <button class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" hidden><span>Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       <div class="nav-links" id="nav-links">
-        <a href="#profil">Profil</a>
-        <a href="#competences">Compétences</a>
-        <a href="#projets">Projets</a>
-        <a href="#satisfaction">Satisfaction</a>
-        <a href="#parcours">Parcours</a>
-        <a class="nav-cta" href="#contact">Me contacter</a>
+        <a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a class="nav-contact" href="#contact">Échangeons <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
   </header>
-
   <main id="contenu">
-    <section class="hero section">
-      <div class="hero-glow hero-glow-one"></div>
-      <div class="hero-glow hero-glow-two"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow"><span></span> Disponible pour des opportunités</p>
-          <h1>Développeur <em>full stack</em>, desktop, mobile et créateur digital.</h1>
-          <p class="hero-lead">Basé à Bafoussam, je conçois des applications web, logiciels desktop, applications mobiles et contenus visuels. Je m'adapte rapidement aux langages, outils et contraintes du projet.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projets">Découvrir mon travail <span aria-hidden="true">↗</span></a>
-            <a class="button button-secondary" href="assets/cv-ngnietcho-tchoupe-anicet.pdf" download>Télécharger mon CV</a>
-          </div>
-          <div class="quick-contact" aria-label="Coordonnées principales">
-            <a href="mailto:tchoupeanicet68@gmail.com">tchoupeanicet68@gmail.com</a>
-            <span aria-hidden="true">•</span>
-            <a href="tel:+237699923248">+237 699 923 248</a>
-          </div>
-        </div>
-
-        <div class="portrait-wrap reveal">
-          <div class="portrait-card">
-            <img src="assets/photo-ngnietcho-anicet.jpg" alt="Portrait professionnel de NGNIETCHO TCHOUPE ANICET" width="960" height="1280">
-            <div class="portrait-caption">
-              <span class="status-dot"></span>
-              <div><strong>Professionnel · Rigoureux · Créatif</strong><small>Bafoussam, Cameroun</small></div>
-            </div>
-          </div>
-          <div class="floating-card floating-code" aria-hidden="true">&lt;/&gt;<small>Build with purpose</small></div>
-        </div>
+    <section class="hero container" id="accueil" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="availability"><span aria-hidden="true"></span> Ouvert aux opportunités professionnelles</p>
+        <p class="eyebrow">NGNIETCHO TCHOUPE ANICET · DÉVELOPPEUR FULL STACK</p>
+        <h1 id="hero-title">Des idées aux<br>applications <em>utiles.</em></h1>
+        <p class="hero-lead">Je conçois des interfaces claires et développe les fonctionnalités qui les font vivre. Du frontend aux données, je relie expérience utilisateur et logique métier.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projets">Explorer mes projets <span aria-hidden="true">↘</span></a><a class="button button-outline" href="#contact">Me contacter <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-context"><span>Bafoussam, Cameroun</span><span>Licence en génie logiciel · en cours</span></div>
       </div>
+      <figure class="portrait">
+        <div class="portrait-image"><img src="assets/photo-ngnietcho-anicet.jpg" alt="Portrait d’Anicet Tchoupe à son bureau" width="960" height="1280" fetchpriority="high"></div>
+        <figcaption><span>Analyser. Concevoir. Développer.</span><span class="portrait-index" aria-hidden="true">01 / PROFIL</span></figcaption>
+      </figure>
     </section>
 
-    <section class="metrics" aria-label="Repères professionnels">
-      <div class="container metrics-grid reveal">
-        <div><strong>Full</strong><span>Stack web</span></div>
-        <div><strong>4+</strong><span>Projets applicatifs</span></div>
-        <div><strong>CV</strong><span>À jour</span></div>
-        <div><strong>360°</strong><span>Web · Desktop · Mobile · Vidéo</span></div>
-      </div>
-    </section>
+    <div class="expertise-band"><div class="container expertise-inner"><p>DU BESOIN AU PRODUIT</p><span>Développement full stack</span><span>Interfaces &amp; expérience utilisateur</span><span>Intégration de paiement</span></div></div>
 
-    <section class="section" id="profil">
-      <div class="container split-layout">
-        <div class="section-heading reveal">
-          <p class="eyebrow"><span></span> À propos</p>
-          <h2>Un profil full stack avec une vision produit.</h2>
-        </div>
-        <div class="about-copy reveal">
-          <p>Étudiant en BTS Génie Logiciel à l’Institut Universitaire La Pointe, je développe des solutions web, desktop et mobiles en reliant analyse, conception, programmation et expérience utilisateur.</p>
-          <p>Je ne me limite pas au web : je peux apprendre et m'adapter à différents langages selon le besoin. Mon objectif est de livrer une solution stable, claire et utile, quel que soit l'environnement technique.</p>
-          <p>Mon projet principal, <strong>YAMO BUSINESS</strong>, m’a permis de travailler sur une plateforme complète de mise en relation commerciale : catalogue, services, messagerie, paiement sécurisé, portefeuille, géolocalisation et recommandations.</p>
-          <div class="values">
-            <article><span>01</span><h3>Rigueur</h3><p>Comprendre le problème avant de construire la solution.</p></article>
-            <article><span>02</span><h3>Créativité</h3><p>Concevoir des interfaces claires et adaptées au contexte.</p></article>
-            <article><span>03</span><h3>Résultats</h3><p>Transformer les besoins en fonctionnalités réellement utilisables.</p></article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section skills-section" id="competences">
-      <div class="container">
-        <div class="section-heading centered reveal">
-          <p class="eyebrow"><span></span> Compétences</p>
-          <h2>Une palette complète, du modèle de données au visuel final.</h2>
-          <p>Des compétences techniques et créatives mobilisées selon les objectifs du projet.</p>
-        </div>
-        <div class="skills-grid">
-          <article class="skill-card reveal">
-            <span class="skill-icon">01</span>
-            <h3>Full stack web</h3>
-            <p>Création d’applications web dynamiques, interfaces responsive, logique métier, API et gestion de données.</p>
-            <div class="tags"><span>PHP</span><span>MySQL</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span><span>API</span></div>
-          </article>
-          <article class="skill-card reveal">
-            <span class="skill-icon">02</span>
-            <h3>Desktop & mobile</h3>
-            <p>Applications desktop, applications mobiles, interfaces de gestion et programmation orientée objet.</p>
-            <div class="tags"><span>C</span><span>Java</span><span>Kotlin</span><span>VB.NET</span><span>Mobile</span><span>Desktop</span></div>
-          </article>
-          <article class="skill-card reveal">
-            <span class="skill-icon">03</span>
-            <h3>Analyse & conception</h3>
-            <p>Formalisation des besoins, modélisation des processus et conception des systèmes.</p>
-            <div class="tags"><span>UML</span><span>MERISE</span><span>Base de données</span><span>Architecture</span></div>
-          </article>
-          <article class="skill-card reveal">
-            <span class="skill-icon">04</span>
-            <h3>Création multimédia</h3>
-            <p>Production de contenus visuels pour valoriser un produit, une marque, un événement ou une idée.</p>
-            <div class="tags"><span>Graphisme</span><span>Affiches</span><span>Montage vidéo</span><span>Retouche photo</span><span>Design visuel</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section offer-section" id="services-creatifs">
-      <div class="container">
-        <div class="section-heading centered reveal">
-          <p class="eyebrow"><span></span> Services</p>
-          <h2>Un accompagnement complet pour concevoir, développer et valoriser un projet.</h2>
-          <p>Je peux intervenir sur le web, le desktop, le mobile, la présentation visuelle et les contenus qui donnent confiance au public.</p>
-        </div>
-        <div class="offer-grid">
-          <article class="offer-card reveal">
-            <span>01</span>
-            <h3>Développement full stack</h3>
-            <p>Sites, plateformes web, tableaux de bord, formulaires, bases de données, API et parcours utilisateurs.</p>
-          </article>
-          <article class="offer-card reveal">
-            <span>02</span>
-            <h3>Graphisme</h3>
-            <p>Affiches, visuels de marque, supports de présentation, contenus pour réseaux sociaux et maquettes.</p>
-          </article>
-          <article class="offer-card reveal">
-            <span>03</span>
-            <h3>Applications desktop & mobile</h3>
-            <p>Logiciels de gestion, applications mobiles, planification, réservation, covoiturage et outils métier.</p>
-          </article>
-          <article class="offer-card reveal">
-            <span>04</span>
-            <h3>Montage vidéo</h3>
-            <p>Montage court, présentation de produit, vidéos promotionnelles, habillage texte et rythme adapté au message.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section project-section" id="projets">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow"><span></span> Projet phare</p>
-          <h2>YAMO BUSINESS</h2>
-        </div>
-        <article class="featured-project reveal">
-          <div class="project-visual">
-            <div class="browser-bar"><i></i><i></i><i></i><span>yamo.business</span></div>
-            <div class="project-screen">
-              <div class="yb-logo">YB</div>
-              <p>Commerce local.<br><strong>Confiance globale.</strong></p>
-              <div class="screen-chips"><span>Produits</span><span>Services</span><span>Paiement sécurisé</span></div>
-            </div>
-          </div>
-          <div class="project-copy">
-            <div class="project-meta"><span>Startup · Marketplace</span><span class="private-badge">Code privé</span></div>
-            <h3>Plateforme de mise en relation commerciale et de services</h3>
-            <p>Une marketplace adaptée au contexte camerounais, pensée pour permettre aux utilisateurs d’acheter, vendre et proposer des services avec un parcours de confiance.</p>
-            <ul class="feature-list">
-              <li>Catalogue de produits et services</li>
-              <li>Messagerie et négociation</li>
-              <li>Paiement Mobile Money sous séquestre</li>
-              <li>Portefeuille, retraits et vérification de profils</li>
-              <li>Recommandations et géolocalisation</li>
-            </ul>
-            <div class="tags project-tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Python</span><span>UML</span></div>
-            <a class="button button-primary project-link" href="https://yamo-business.alwaysdata.net" target="_blank" rel="noopener noreferrer">Visiter la plateforme <span aria-hidden="true">↗</span></a>
-          </div>
+    <section class="section container" id="projets" aria-labelledby="projets-title">
+      <div class="section-heading"><div><p class="eyebrow">01 — RÉALISATIONS</p><h2 id="projets-title">Des projets concrets.<br><em>Des responsabilités identifiées.</em></h2></div><p>Plateformes métier, commerce et connectivité : une sélection de travaux qui reflètent ma manière de construire des produits web.</p></div>
+      <div class="project-grid">
+        <article class="project-card" id="projet-yamo" aria-labelledby="yamo-title">
+          <div class="project-art art-yamo" aria-hidden="true"><div class="art-top"><span>COMMERCE &amp; SERVICES</span><span>01</span></div><div class="art-wordmark">YAMO<span>BUSINESS</span></div><div class="art-bottom"><span>Découvrir</span><i></i><span>Échanger</span><i></i><span>Entreprendre</span></div></div>
+          <div class="project-content"><div class="project-meta"><span>Développement full stack</span><span class="badge">En amélioration continue</span></div><h3 id="yamo-title">YAMO BUSINESS</h3><p class="project-subtitle">Une plateforme de commerce et de services.</p><p>Une marketplace adaptée au contexte camerounais, réunissant produits, services et échanges entre utilisateurs dans un même parcours.</p><ul class="feature-list"><li>Catalogue, messagerie et négociation.</li><li>Paiement Mobile Money, portefeuille et retraits.</li><li>Géolocalisation et recommandations.</li></ul><p class="contribution"><strong>Mon rôle</strong> — Développement full stack et amélioration continue des parcours et des fonctionnalités.</p><ul class="tags" aria-label="Technologies YAMO BUSINESS"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Python</li></ul><a class="project-link" href="https://yamo-business.alwaysdata.net" target="_blank" rel="noopener noreferrer">Découvrir YAMO BUSINESS <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a></div>
         </article>
 
-        <article class="featured-project reveal" id="projet-local-x" aria-labelledby="titre-local-x">
-          <div class="project-visual">
-            <div class="browser-bar"><i></i><i></i><i></i><span>local-x.alwaysdata.net</span></div>
-            <div class="project-screen">
-              <div class="yb-logo" aria-hidden="true">LX</div>
-              <p>Marchés agricoles.<br><strong>Parcours numériques.</strong></p>
-              <div class="screen-chips"><span>Matières &amp; vagues</span><span>Cartes uniques</span><span>Administration</span></div>
-            </div>
-          </div>
-          <div class="project-copy">
-            <div class="project-meta"><span>Application métier · Agriculture</span><span class="private-badge">Code privé</span></div>
-            <h3 id="titre-local-x">LOCAL X — Gestion de cartes liées aux matières premières agricoles</h3>
-            <p>Une plateforme conçue pour acheter, vendre et échanger des cartes liées aux matières premières agricoles. Les utilisateurs choisissent une matière, une vague et une quantité, consultent l’aperçu de leur opération et suivent leurs cartes depuis un espace personnel.</p>
-            <ul class="feature-list">
-              <li>Achat et vente par quantité avec aperçu calculé côté serveur</li>
-              <li>Historique des cours et navigation dynamique avec AJAX</li>
-              <li>Portefeuille interne, dépôts et retraits à validation manuelle</li>
-              <li>Échanges physiques, vérification email et contrôle des accès</li>
-              <li>Transactions SQL, idempotence et tests de concurrence</li>
-            </ul>
-            <p><strong>Mon intervention :</strong> développement full stack des espaces utilisateur et administrateur, architecture MVC avec Services et Repositories, tests d’intégration PHP/MySQL et vérifications responsive avec Playwright.</p>
-            <div class="tags project-tags"><span>PHP 8</span><span>MySQL</span><span>JavaScript</span><span>AJAX</span><span>Playwright</span></div>
-            <a class="button button-primary project-link" href="https://local-x.alwaysdata.net" target="_blank" rel="noopener noreferrer">Visiter la plateforme <span aria-hidden="true">↗</span></a>
-          </div>
+        <article class="project-card" id="projet-local-x" aria-labelledby="local-x-title">
+          <div class="project-art art-local" aria-hidden="true"><div class="art-top"><span>MATIÈRES PREMIÈRES AGRICOLES</span><span>02</span></div><div class="art-wordmark">LOCAL <b>X</b></div><div class="art-bottom"><span>Matière</span><i></i><span>Vague</span><i></i><span>Quantité</span></div></div>
+          <div class="project-content"><div class="project-meta"><span>Développement full stack</span><span class="badge">Application métier</span></div><h3 id="local-x-title">LOCAL X</h3><p class="project-subtitle">Des cartes uniques liées aux marchés agricoles.</p><p>Une application responsive pour acheter, vendre et échanger des cartes par matière et par vague, avec un espace utilisateur et une administration dédiée.</p><ul class="feature-list"><li>Opérations par quantité et aperçus calculés côté serveur.</li><li>Historique des cours et suivi des cartes détenues.</li><li>Portefeuille et paiements à validation manuelle.</li></ul><p class="contribution"><strong>Mon rôle</strong> — Interfaces, architecture MVC, logique métier et tests d’intégration des opérations.</p><ul class="tags" aria-label="Technologies LOCAL X"><li>PHP 8</li><li>MySQL</li><li>JavaScript / AJAX</li><li>Playwright</li></ul><a class="project-link" href="https://local-x.alwaysdata.net" target="_blank" rel="noopener noreferrer">Découvrir LOCAL X <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a></div>
         </article>
 
-        <div class="project-list reveal" aria-label="Autres projets et domaines de travail">
-          <div>
-            <p class="eyebrow"><span></span> Autres projets réalisés</p>
-            <h3>Des projets non hébergés, mais utiles pour comprendre mon niveau réel.</h3>
-          </div>
-          <ul>
-            <li><strong>Application desktop IMCS</strong><span>Gestion des dossiers, suivi administratif et organisation des informations.</span></li>
-            <li><strong>Application mobile de planification intelligente</strong><span>Gestion des tâches, priorités et emploi du temps.</span></li>
-            <li><strong>Application mobile de covoiturage</strong><span>Parcours mobile orienté mise en relation et gestion de trajets.</span></li>
-            <li><strong>Application web de réservation de bus</strong><span>Recherche, réservation, gestion des trajets et expérience utilisateur.</span></li>
-            <li><strong>Supports graphiques</strong><span>Affiches, flyers, visuels publicitaires, présentations.</span></li>
-            <li><strong>Montages vidéo</strong><span>Contenus promotionnels courts, habillage texte et montage pour réseaux sociaux.</span></li>
-          </ul>
-        </div>
+        <article class="project-card" id="projet-noussisky" aria-labelledby="noussisky-title">
+          <div class="project-art art-noussisky" aria-hidden="true"><div class="art-top"><span>PORTAIL CAPTIF &amp; MOBILE MONEY</span><span>03</span></div><div class="art-wordmark">NOUSSI<span>SKY / CONNECT</span></div><div class="art-bottom"><span>Forfaits Wi-Fi</span><i></i><span>Paiement</span><i></i><span>Accès Internet</span></div></div>
+          <div class="project-content"><div class="project-meta"><span>Projet collaboratif</span><span class="badge">Frontend &amp; paiement</span></div><h3 id="noussisky-title">NOUSSISKY — Portail captif</h3><p class="project-subtitle">Du paiement Mobile Money à l’accès Internet.</p><p>Une plateforme de commercialisation de forfaits Wi-Fi avec achat via MTN Mobile Money ou Orange Money, suivi des transactions et gestion des accès Internet.</p><ul class="feature-list"><li>Interfaces client et administrateur responsives.</li><li>Intégration Fapshi et attribution des forfaits après paiement.</li><li>Tableau de bord financier et exports PDF, Excel et CSV.</li></ul><p class="contribution"><strong>Mon rôle</strong> — Développeur frontend et intégrateur de paiement : conception des interfaces et intégration Fapshi côté frontend et backend.</p><details class="project-details"><summary>Approfondir ma contribution <span aria-hidden="true">+</span></summary><div><p>Automatisation du suivi des transactions, prévention des doubles paiements, mécanismes d’idempotence et participation aux tests et au déploiement Docker.</p><p><strong>Résultats rapportés sur le projet :</strong> 411 tests automatisés réussis, paiements MTN et Orange Money validés, attribution automatique et unique des droits aux forfaits testée.</p><p class="detail-note">Ces résultats concernent la plateforme NOUSSISKY, développée en collaboration.</p></div></details><ul class="tags" aria-label="Stack du projet NOUSSISKY"><li>React / Vite</li><li>Java 17 / Spring Boot</li><li>MySQL</li><li>Fapshi / REST</li><li>JWT</li><li>Docker / Nginx / Linux</li></ul><a class="project-link" href="https://noussisky.com" target="_blank" rel="noopener noreferrer">Découvrir le portail NOUSSISKY <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a></div>
+        </article>
+
+        <article class="project-card" id="projet-noussisky-vitrine" aria-labelledby="vitrine-title">
+          <div class="project-art art-vitrine" aria-hidden="true"><div class="art-top"><span>PRÉSENCE WEB &amp; COMMUNICATION</span><span>04</span></div><div class="art-wordmark">NOUSSI SKY<span>LE SITE VITRINE</span></div><div class="art-bottom"><span>Présenter</span><i></i><span>Informer</span><i></i><span>Mettre en relation</span></div></div>
+          <div class="project-content"><div class="project-meta"><span>Réalisation individuelle</span><span class="badge">Site vitrine</span></div><h3 id="vitrine-title">NOUSSI SKY — Site vitrine</h3><p class="project-subtitle">Une présence web dédiée aux activités de NOUSSI SKY.</p><p>Un site de présentation distinct du portail captif, conçu pour faire découvrir les activités de NOUSSI SKY et donner aux visiteurs un point d’entrée vers son univers.</p><ul class="feature-list"><li>Conception et développement du site en autonomie.</li><li>Présentation des activités et organisation du contenu.</li><li>Publication sur Cloudflare Pages.</li></ul><p class="contribution"><strong>Mon rôle</strong> — Réalisation complète du site vitrine, de la présentation des contenus à sa mise en ligne.</p><ul class="tags" aria-label="Domaines du site vitrine"><li>Développement web</li><li>Intégration UI</li><li>Cloudflare Pages</li></ul><a class="project-link" href="https://noussisky.pages.dev/" target="_blank" rel="noopener noreferrer">Découvrir le site vitrine <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a></div>
+        </article>
       </div>
+      <p class="projects-note">Pour échanger sur l’architecture, les choix techniques ou mon intervention sur ces projets, <a href="#contact">contactez-moi</a>.</p>
     </section>
 
-    <section class="section satisfaction-section" id="satisfaction">
-      <div class="container">
-        <div class="section-heading centered reveal">
-          <p class="eyebrow"><span></span> Qualité de travail</p>
-          <h2>Une manière de travailler claire, suivie et professionnelle.</h2>
-          <p>Ces indicateurs résument mon niveau d’exigence sur chaque projet : écoute, satisfaction attendue et finition.</p>
-        </div>
-        <div class="satisfaction-grid">
-          <article class="satisfaction-card reveal">
-            <strong>Écoute</strong>
-            <p>Comprendre le besoin, le public visé et les contraintes avant de proposer une solution.</p>
-            <div class="progress-stat"><span>Objectif confiance</span><b data-target="94">0%</b><i style="--value:94%"></i></div>
-          </article>
-          <article class="satisfaction-card reveal">
-            <strong>Clarté</strong>
-            <p>Expliquer les choix, livrer des interfaces simples à utiliser et garder une communication propre.</p>
-            <div class="progress-stat"><span>Satisfaction visée</span><b data-target="94">0%</b><i style="--value:94%"></i></div>
-          </article>
-          <article class="satisfaction-card reveal">
-            <strong>Finition</strong>
-            <p>Soigner les détails : responsive, textes lisibles, images propres, cohérence des couleurs et du message.</p>
-            <div class="progress-stat"><span>Niveau de finition</span><b data-target="94">0%</b><i style="--value:94%"></i></div>
-          </article>
-        </div>
-        <div class="testimonial reveal">
-          <p>Objectif sur chaque projet : livrer quelque chose d'utilisable, crédible et prêt à être montré à un client, un jury ou un partenaire.</p>
-          <span>Engagement professionnel</span>
-        </div>
+    <section class="skills-section section" id="competences" aria-labelledby="competences-title"><div class="container">
+      <div class="section-heading"><div><p class="eyebrow">02 — COMPÉTENCES</p><h2 id="competences-title">Une vision d’ensemble.<br><em>Le souci du détail.</em></h2></div><p>Des compétences mobilisées selon les besoins du projet, de la conception d’une interface à l’intégration de services.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-number">01</span><h3>Frontend &amp; UI</h3><p>Construire des interfaces lisibles, responsives et cohérentes avec les usages.</p><ul class="tags"><li>React.js</li><li>Vite</li><li>JavaScript</li><li>HTML / CSS</li><li>Responsive</li></ul></article>
+        <article class="skill-card"><span class="skill-number">02</span><h3>Backend &amp; données</h3><p>Relier les parcours aux règles métier, aux données et aux services externes.</p><ul class="tags"><li>PHP</li><li>MySQL</li><li>API REST</li><li>MVC</li><li>Intégration de paiement</li></ul></article>
+        <article class="skill-card"><span class="skill-number">03</span><h3>Qualité &amp; livraison</h3><p>Vérifier les comportements, traiter les cas limites et accompagner la mise en ligne.</p><ul class="tags"><li>Tests d’intégration</li><li>Playwright</li><li>Git / GitHub</li><li>Docker</li><li>Linux</li></ul></article>
+        <article class="skill-card"><span class="skill-number">04</span><h3>Intelligence artificielle</h3><p>Utiliser les outils d’IA avec méthode, recul critique et vérification des résultats.</p><ul class="tags"><li>Outils d’IA générative</li><li>Formulation de prompts</li><li>Analyse &amp; synthèse</li><li>Évaluation des résultats</li></ul></article>
       </div>
-    </section>
+    </div></section>
 
-    <section class="section" id="parcours">
-      <div class="container timeline-layout">
-        <div class="section-heading reveal">
-          <p class="eyebrow"><span></span> Parcours</p>
-          <h2>Formation et expériences.</h2>
-          <a class="text-link" href="assets/cv-ngnietcho-tchoupe-anicet.pdf" target="_blank" rel="noopener">Consulter le CV complet ↗</a>
-        </div>
-        <div class="timeline reveal">
-          <article>
-            <time>Depuis 2024</time>
-            <div><p class="timeline-type">Formation</p><h3>BTS Génie Logiciel</h3><p>Institut Universitaire La Pointe — conception, programmation et développement d’applications.</p></div>
-          </article>
-          <article>
-            <time>Juil. — Août 2024</time>
-            <div><p class="timeline-type">Stage académique</p><h3>IMCS</h3><p>Développement web avec PHP, MySQL, HTML, CSS et JavaScript. Gestion de bases de données et travail en équipe.</p></div>
-          </article>
-          <article>
-            <time>Juin — Août 2023</time>
-            <div><p class="timeline-type">Stage pratique</p><h3>Cyber Café NetZone</h3><p>Maintenance informatique, installation de systèmes, assistance utilisateurs et configuration réseau de base.</p></div>
-          </article>
-          <article>
-            <time>2023 — 2024</time>
-            <div><p class="timeline-type">Diplôme</p><h3>Baccalauréat ESG — Série scientifique</h3><p>Collège Saint Thomas de Bafoussam.</p></div>
-          </article>
-        </div>
-      </div>
-    </section>
+    <section class="section container about-section" id="parcours" aria-labelledby="parcours-title"><div class="about-copy"><p class="eyebrow">03 — PARCOURS</p><h2 id="parcours-title">Apprendre en profondeur.<br><em>Construire pour de vrai.</em></h2><p>Je suis NGNIETCHO TCHOUPE ANICET, développeur full stack basé à Bafoussam, au Cameroun. Mes projets m’amènent à travailler autant sur l’interface que sur les données, les paiements et les parcours métier.</p><p>J’aime comprendre le besoin avant de proposer une solution, expliquer mes choix et améliorer le produit à partir des retours d’utilisation.</p><a class="text-link" href="https://github.com/tchoupeanicet68-a11y" target="_blank" rel="noopener noreferrer">Retrouvez-moi sur GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a></div><div class="education"><p class="eyebrow">FORMATION ACTUELLE</p><span class="badge">En cours</span><h3>Licence en<br>génie logiciel</h3><p class="school">Université l’Horizon</p><p>Bafoussam, Cameroun</p><div class="education-footer"><span>Analyse</span><span>Conception</span><span>Développement</span></div></div></section>
 
-    <section class="section contact-section" id="contact">
-      <div class="container contact-card reveal">
-        <div>
-          <p class="eyebrow light"><span></span> Parlons de votre projet</p>
-          <h2>Une idée, une mission ou une opportunité&nbsp;?</h2>
-          <p>Je suis disponible pour échanger sur un stage, une collaboration ou un projet numérique.</p>
-        </div>
-        <div class="contact-actions">
-          <a class="button button-light" href="mailto:tchoupeanicet68@gmail.com">M’envoyer un email</a>
-          <a class="button button-outline-light" href="https://wa.me/237699923248" target="_blank" rel="noopener">Discuter sur WhatsApp</a>
-        </div>
-        <div class="contact-details">
-          <a href="tel:+237699923248"><small>Téléphone</small><strong>+237 699 923 248</strong></a>
-          <a href="mailto:tchoupeanicet68@gmail.com"><small>Email</small><strong>tchoupeanicet68@gmail.com</strong></a>
-          <a href="https://github.com/tchoupeanicet68-a11y" target="_blank" rel="noopener"><small>GitHub</small><strong>@tchoupeanicet68-a11y</strong></a>
-        </div>
-      </div>
-    </section>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="container contact-inner"><div><p class="eyebrow">04 — CONTACT</p><h2 id="contact-title">Construisons<br><em>la suite ensemble.</em></h2><p>Vous recherchez un développeur impliqué dans le produit autant que dans sa réalisation ? Échangeons sur votre équipe, votre projet ou une opportunité professionnelle.</p></div><div class="contact-links"><a href="mailto:tchoupeanicet68@gmail.com"><span>Email</span><strong>tchoupeanicet68@gmail.com</strong><i aria-hidden="true">↗</i></a><a href="tel:+237699923248"><span>Téléphone</span><strong>+237 699 923 248</strong><i aria-hidden="true">↗</i></a><a href="https://wa.me/237699923248" target="_blank" rel="noopener noreferrer"><span>Discutons</span><strong>Me contacter sur WhatsApp</strong><i aria-hidden="true">↗</i><span class="sr-only"> (nouvel onglet)</span></a></div></div></section>
   </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>© <span id="year">2026</span> NGNIETCHO TCHOUPE ANICET</p>
-      <p>Conçu avec rigueur à Bafoussam, Cameroun.</p>
-      <a href="#accueil" aria-label="Retour en haut">↑</a>
-    </div>
-  </footer>
+  <footer class="footer container"><p>© <span id="year">2026</span> Anicet Tchoupe</p><span>Développement &amp; conception · Bafoussam</span><a href="#accueil">Retour en haut <span aria-hidden="true">↑</span></a></footer>
 </body>
 </html>

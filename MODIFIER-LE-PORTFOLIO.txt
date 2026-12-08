@@ -1,0 +1,59 @@
+MODIFIER LE PORTFOLIO D'ANICET TCHOUPE
+=====================================
+
+Adresse publique :
+https://tchoupeanicet68-a11y.github.io/portfolio-ngnietcho-anicet/
+
+1. CHANGER LA PHOTO
+Remplacer assets/photo-ngnietcho-anicet.jpg par la nouvelle photo JPEG.
+Conserver exactement ce nom de fichier. Une image verticale de bonne qualité
+est préférable (par exemple 960 x 1280 pixels).
+Le cadrage est défini dans assets/style.css, sélecteur .portrait-image img.
+Après remplacement, mettre à jour le paramètre de version de l'image dans
+index.html si le navigateur conserve l'ancienne photo (exemple ?v=20261209).
+Actualiser aussi l'adresse og:image dans index.html pour le partage social.
+
+2. MODIFIER LES TEXTES, PROJETS ET LIENS
+Ouvrir index.html dans un éditeur de texte (par exemple VS Code), en UTF-8.
+Les projets se trouvent dans la section id="projets" :
+- projet-yamo : YAMO BUSINESS ;
+- projet-local-x : LOCAL X ;
+- projet-noussisky : portail captif et paiement ;
+- projet-noussisky-vitrine : site vitrine.
+Changer uniquement le texte souhaité ou les adresses href des liens.
+Le rôle et les résultats NOUSSISKY reprennent les informations fournies
+par Anicet. Mettre ces résultats à jour selon les validations du projet.
+Ne pas publier de données privées, de mots de passe ou de comptes client.
+
+3. MODIFIER LES COULEURS
+Ouvrir assets/style.css. Les couleurs principales sont définies dans :root :
+--ink (bleu nuit), --accent (bleu), --paper (fond), --muted (texte secondaire).
+Garder un contraste suffisant pour la lisibilité.
+
+4. VERIFIER AVANT PUBLICATION
+Ouvrir index.html dans Chrome ou via Wamp.
+Vérifier le menu mobile, les 4 projets, les liens et le bloc Contact.
+Tester au minimum en 390 et 1440 pixels de largeur.
+Le site ne nécessite ni compilation ni dépendances JavaScript.
+
+5. PUBLIER
+Depuis un terminal dans ce dossier :
+git status
+git diff --check
+git add -- index.html assets/style.css assets/script.js assets/favicon.svg MODIFIER-LE-PORTFOLIO.txt
+git commit -m "Update portfolio presentation"
+git push origin main
+
+Si la photo a été remplacée, ajouter également :
+git add -- assets/photo-ngnietcho-anicet.jpg
+avant le commit.
+
+GitHub Pages publie la branche main, à la racine du dépôt.
+Attendre la réussite de "pages build and deployment" dans l'onglet Actions
+du dépôt GitHub. Un push réussi ne signifie pas que la publication est finie.
+Pour une modification CSS ou JS, mettre à jour ?v= dans index.html pour
+les assets concernés afin de renouveler automatiquement leur cache.
+
+Le CV PDF existant est conservé mais n'est plus proposé dans l'interface :
+il faut le mettre à jour avec la formation et le positionnement actuels
+avant de le remettre en téléchargement.
