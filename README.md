@@ -8,7 +8,7 @@ Portfolio de développeur full stack, étudiant en licence de génie logiciel
 - **YAMO BUSINESS** : marketplace et services, développement full stack et amélioration continue.
 - **LOCAL X** : application de gestion de cartes liées aux matières premières agricoles.
 - **NOUSSISKY — Portail captif** : contribution frontend et intégration de paiement Mobile Money.
-- **NOUSSI SKY — Site vitrine** : réalisation individuelle du site de présentation.
+- **NOUSSISKY — Site vitrine** : réalisation individuelle du site de présentation.
 
 Les rôles et résultats présentés reprennent les informations fournies par l’auteur.
 Les visuels des projets sont des compositions graphiques, pas des captures des applications.
@@ -16,7 +16,20 @@ Les visuels des projets sont des compositions graphiques, pas des captures des a
 ## Consultation et modification
 
 Site statique HTML, CSS et JavaScript, sans compilation ni dépendance externe.
-Ouvrir `index.html` dans un navigateur ou servir le dossier avec un serveur local.
+Manrope et DM Sans sont hébergées localement avec leurs licences OFL dans `assets/fonts/`.
+YAMO BUSINESS est mis en avant comme projet principal. Chaque projet possède un
+accordéon natif utilisable au clavier et sans JavaScript.
+Les animations respectent `prefers-reduced-motion` et peuvent être réduites
+avec le bouton en pied de page.
+
+Les palettes des cartes sont relevées dans les styles publics des projets :
+- YAMO BUSINESS : bleu `#091ec2` et rose `#ff0055` ;
+- LOCAL X : vert `#082c20` / `#126b45` et or `#e5b83f` ;
+- NOUSSISKY : violet `#130a25` / `#281642` et orange `#ff8a22`.
+
+Servir le dossier avec un serveur local, par exemple Wamp :
+`http://localhost/portfolio-ngnietcho-anicet/`.
+Le protocole HTTP est nécessaire pour vérifier le préchargement des polices dans Chrome.
 La navigation et les projets restent accessibles sans JavaScript.
 
 Le guide `MODIFIER-LE-PORTFOLIO.txt` explique comment changer la photo, les textes,

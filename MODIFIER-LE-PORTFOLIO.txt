@@ -29,9 +29,24 @@ Ne pas publier de données privées, de mots de passe ou de comptes client.
 Ouvrir assets/style.css. Les couleurs principales sont définies dans :root :
 --ink (bleu nuit), --accent (bleu), --paper (fond), --muted (texte secondaire).
 Garder un contraste suffisant pour la lisibilité.
+assets/personnalite.css contient la typographie et les variantes des projets.
+Les palettes de marque sont documentées en tête de ce fichier : ne pas les
+remplacer par des couleurs arbitraires si les identités des projets restent identiques.
+Les polices Manrope et DM Sans sont locales dans assets/fonts/, avec leurs licences.
+
+ANIMATIONS ET DETAILS
+Chaque projet possède un élément <details> et une flèche <summary> dans index.html.
+Modifier les paragraphes de .details-content pour compléter sa présentation.
+L'ouverture reste fonctionnelle sans JavaScript et au clavier.
+Les mouvements sont définis dans assets/personnalite.css et assets/script.js.
+Le bouton en pied de page permet de réduire les animations ; la préférence système
+"réduire les mouvements" est également respectée.
 
 4. VERIFIER AVANT PUBLICATION
-Ouvrir index.html dans Chrome ou via Wamp.
+Ouvrir le portfolio via Wamp, par exemple :
+http://localhost/portfolio-ngnietcho-anicet/
+Utiliser HTTP plutôt qu'un double-clic sur index.html pour vérifier correctement
+le chargement des polices locales (Chrome limite les préchargements en file://).
 Vérifier le menu mobile, les 4 projets, les liens et le bloc Contact.
 Tester au minimum en 390 et 1440 pixels de largeur.
 Le site ne nécessite ni compilation ni dépendances JavaScript.
@@ -40,7 +55,7 @@ Le site ne nécessite ni compilation ni dépendances JavaScript.
 Depuis un terminal dans ce dossier :
 git status
 git diff --check
-git add -- index.html assets/style.css assets/script.js assets/favicon.svg MODIFIER-LE-PORTFOLIO.txt
+git add -- index.html assets/style.css assets/personnalite.css assets/script.js assets/favicon.svg MODIFIER-LE-PORTFOLIO.txt
 git commit -m "Update portfolio presentation"
 git push origin main
 
